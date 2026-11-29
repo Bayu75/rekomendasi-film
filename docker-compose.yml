@@ -1,0 +1,44 @@
+# Jalankan: docker compose up --build
+# Prasyarat: file .env (salin dari .env.example) dan CSV di data/processed/movies_clean_final.csv
+services:
+  db:
+    image: mysql:8.0
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-moviematch}
+      MYSQL_DATABASE: moviematch
+    volumes:
+      - db_data:/var/lib/mysql
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "mysqladmin",
+          "ping",
+          "-h",
+          "localhost",
+          "-p${MYSQL_ROOT_PASSWORD:-moviematch}",
+        ]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  web:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      SECRET_KEY: ${SECRET_KEY:?Isi SECRET_KEY di file .env}
+      DATABASE_URL: mysql+pymysql://root:${MYSQL_ROOT_PASSWORD:-moviematch}@db:3306/moviematch
+      MOVIEMATCH_MODEL: /app/model_store/recommender.joblib
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./data:/app/data
+      - model_data:/app/model_store
+
+volumes:
+  db_data:
+  model_data:
