@@ -1,0 +1,5 @@
+Metode,Total_Fitur,Precision@5,Recall@5,Precision@10,Recall@10,Latensi_ms
+TF-IDF Gabungan (Baseline),51745,0.4187,0.0008,0.4173,0.0015,7.14
+TF-IDF Per Kolom - Seragam (0.25/0.25/0.25/0.25),69068,0.804,0.0015,0.8153,0.0032,9.21
+TF-IDF Per Kolom - Alur & Keyword (0.40/0.20/0.25/0.15),69068,0.886,0.0017,0.8827,0.0034,8.9
+TF-IDF Per Kolom - Genre & Tema (0.30/0.30/0.25/0.15),69068,0.95,0.0019,0.9487,0.0038,9.07

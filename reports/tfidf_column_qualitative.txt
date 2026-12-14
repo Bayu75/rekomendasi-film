@@ -1,0 +1,63 @@
+================================================================================
+FILM ACUAN: Inception (2010.0) | Genre: ['Action', 'Thriller', 'Science Fiction', 'Mystery', 'Adventure'] | Sutradara: ['Christopher Nolan']
+================================================================================
+
+[TF-IDF Gabungan (Baseline)]
+  1. UFO - Distruggete base Luna! (1971.0) | Sim=0.1263 | Akhir=0.8805 | Genre=['Science Fiction', 'Action', 'Thriller'] | Sutradara=[]
+  2. The Flying Man (2013.0) | Sim=0.1235 | Akhir=0.8417 | Genre=['Action', 'Mystery', 'Science Fiction'] | Sutradara=['Marcus Alqueres']
+  3. Bottom of the World (2017.0) | Sim=0.1168 | Akhir=0.7590 | Genre=['Drama', 'Mystery', 'Thriller'] | Sutradara=['Richard Sears']
+  4. III (2015.0) | Sim=0.1152 | Akhir=0.7469 | Genre=['Thriller', 'Drama', 'Horror'] | Sutradara=['Pavel Khvaleev']
+  5. Straight Story (2006.0) | Sim=0.1105 | Akhir=0.6893 | Genre=['Science Fiction', 'Comedy'] | Sutradara=['Efi Mouriki', 'Vladimiros Kiriakidis']
+
+[TF-IDF Per Kolom - Seragam (0.25/0.25/0.25/0.25)]
+  1. Interstellar (2014.0) | Sim=0.4091 (ov=0.000, ge=0.636, kw=0.000, di=1.000) | Akhir=0.9896 | Genre=['Adventure', 'Drama', 'Science Fiction'] | Sutradara=['Christopher Nolan']
+  2. Memento (2000.0) | Sim=0.4075 (ov=0.000, ge=0.630, kw=0.000, di=1.000) | Akhir=0.9829 | Genre=['Mystery', 'Thriller'] | Sutradara=['Christopher Nolan']
+  3. The Prestige (2006.0) | Sim=0.3998 (ov=0.010, ge=0.590, kw=0.000, di=1.000) | Akhir=0.9493 | Genre=['Drama', 'Mystery', 'Thriller'] | Sutradara=['Christopher Nolan']
+  4. Insomnia (2002.0) | Sim=0.3791 (ov=0.000, ge=0.517, kw=0.000, di=1.000) | Akhir=0.8096 | Genre=['Crime', 'Mystery', 'Thriller'] | Sutradara=['Christopher Nolan']
+  5. The Dark Knight (2008.0) | Sim=0.3465 (ov=0.000, ge=0.386, kw=0.000, di=1.000) | Akhir=0.7669 | Genre=['Drama', 'Action', 'Crime', 'Thriller'] | Sutradara=['Christopher Nolan']
+
+[TF-IDF Per Kolom - Alur & Keyword (0.40/0.20/0.25/0.15)]
+  1. Interstellar (2014.0) | Sim=0.2773 (ov=0.000, ge=0.636, kw=0.000, di=1.000) | Akhir=0.9896 | Genre=['Adventure', 'Drama', 'Science Fiction'] | Sutradara=['Christopher Nolan']
+  2. Memento (2000.0) | Sim=0.2760 (ov=0.000, ge=0.630, kw=0.000, di=1.000) | Akhir=0.9803 | Genre=['Mystery', 'Thriller'] | Sutradara=['Christopher Nolan']
+  3. The Prestige (2006.0) | Sim=0.2718 (ov=0.010, ge=0.590, kw=0.000, di=1.000) | Akhir=0.9471 | Genre=['Drama', 'Mystery', 'Thriller'] | Sutradara=['Christopher Nolan']
+  4. Insomnia (2002.0) | Sim=0.2533 (ov=0.000, ge=0.517, kw=0.000, di=1.000) | Akhir=0.7606 | Genre=['Crime', 'Mystery', 'Thriller'] | Sutradara=['Christopher Nolan']
+  5. The Dark Knight (2008.0) | Sim=0.2272 (ov=0.000, ge=0.386, kw=0.000, di=1.000) | Akhir=0.6647 | Genre=['Drama', 'Action', 'Crime', 'Thriller'] | Sutradara=['Christopher Nolan']
+
+[TF-IDF Per Kolom - Genre & Tema (0.30/0.30/0.25/0.15)]
+  1. Interstellar (2014.0) | Sim=0.3409 (ov=0.000, ge=0.636, kw=0.000, di=1.000) | Akhir=0.9896 | Genre=['Adventure', 'Drama', 'Science Fiction'] | Sutradara=['Christopher Nolan']
+  2. Memento (2000.0) | Sim=0.3390 (ov=0.000, ge=0.630, kw=0.000, di=1.000) | Akhir=0.9748 | Genre=['Mystery', 'Thriller'] | Sutradara=['Christopher Nolan']
+  3. The Prestige (2006.0) | Sim=0.3298 (ov=0.010, ge=0.590, kw=0.000, di=1.000) | Akhir=0.9013 | Genre=['Drama', 'Mystery', 'Thriller'] | Sutradara=['Christopher Nolan']
+  4. Insomnia (2002.0) | Sim=0.3050 (ov=0.000, ge=0.517, kw=0.000, di=1.000) | Akhir=0.6546 | Genre=['Crime', 'Mystery', 'Thriller'] | Sutradara=['Christopher Nolan']
+  5. Paycheck (2003.0) | Sim=0.3000 (ov=0.000, ge=1.000, kw=0.000, di=0.000) | Akhir=0.5734 | Genre=['Action', 'Adventure', 'Mystery', 'Science Fiction', 'Thriller'] | Sutradara=['John Woo']
+
+================================================================================
+FILM ACUAN: The Dark Knight (2008.0) | Genre: ['Drama', 'Action', 'Crime', 'Thriller'] | Sutradara: ['Christopher Nolan']
+================================================================================
+
+[TF-IDF Gabungan (Baseline)]
+  1. The Dark Knight Rises (2012.0) | Sim=0.3728 | Akhir=0.9749 | Genre=['Action', 'Crime', 'Drama', 'Thriller'] | Sutradara=['Christopher Nolan']
+  2. Batman: Under the Red Hood (2010.0) | Sim=0.2955 | Akhir=0.7675 | Genre=['Action', 'Animation'] | Sutradara=['Brandon Vietti']
+  3. Batman Begins (2005.0) | Sim=0.2882 | Akhir=0.7512 | Genre=['Action', 'Crime', 'Drama'] | Sutradara=['Christopher Nolan']
+  4. Batman (1989.0) | Sim=0.2711 | Akhir=0.6800 | Genre=['Fantasy', 'Action'] | Sutradara=['Tim Burton']
+  5. Batman Returns (1992.0) | Sim=0.2718 | Akhir=0.6610 | Genre=['Action', 'Fantasy'] | Sutradara=['Tim Burton']
+
+[TF-IDF Per Kolom - Seragam (0.25/0.25/0.25/0.25)]
+  1. The Dark Knight Rises (2012.0) | Sim=0.6810 (ov=0.297, ge=1.000, kw=0.426, di=1.000) | Akhir=0.9738 | Genre=['Action', 'Crime', 'Drama', 'Thriller'] | Sutradara=['Christopher Nolan']
+  2. Batman Begins (2005.0) | Sim=0.5923 (ov=0.152, ge=0.865, kw=0.351, di=1.000) | Akhir=0.8039 | Genre=['Action', 'Crime', 'Drama'] | Sutradara=['Christopher Nolan']
+  3. Following (1998.0) | Sim=0.4715 (ov=0.036, ge=0.850, kw=0.000, di=1.000) | Akhir=0.5569 | Genre=['Crime', 'Drama', 'Thriller'] | Sutradara=['Christopher Nolan']
+  4. Insomnia (2002.0) | Sim=0.3960 (ov=0.000, ge=0.584, kw=0.000, di=1.000) | Akhir=0.4019 | Genre=['Crime', 'Mystery', 'Thriller'] | Sutradara=['Christopher Nolan']
+  5. Dunkirk (2017.0) | Sim=0.3662 (ov=0.010, ge=0.455, kw=0.000, di=1.000) | Akhir=0.3834 | Genre=['Action', 'Drama', 'History', 'Thriller', 'War'] | Sutradara=['Christopher Nolan']
+
+[TF-IDF Per Kolom - Alur & Keyword (0.40/0.20/0.25/0.15)]
+  1. The Dark Knight Rises (2012.0) | Sim=0.5756 (ov=0.297, ge=1.000, kw=0.426, di=1.000) | Akhir=0.9738 | Genre=['Action', 'Crime', 'Drama', 'Thriller'] | Sutradara=['Christopher Nolan']
+  2. Batman Begins (2005.0) | Sim=0.4718 (ov=0.152, ge=0.865, kw=0.351, di=1.000) | Akhir=0.7476 | Genre=['Action', 'Crime', 'Drama'] | Sutradara=['Christopher Nolan']
+  3. Following (1998.0) | Sim=0.3345 (ov=0.036, ge=0.850, kw=0.000, di=1.000) | Akhir=0.4322 | Genre=['Crime', 'Drama', 'Thriller'] | Sutradara=['Christopher Nolan']
+  4. Batman: Assault on Arkham (2014.0) | Sim=0.2780 (ov=0.160, ge=0.741, kw=0.263, di=0.000) | Akhir=0.3148 | Genre=['Thriller', 'Animation', 'Action', 'Crime'] | Sutradara=['Ethan Spaulding', 'Jay Oliva']
+  5. Insomnia (2002.0) | Sim=0.2668 (ov=0.000, ge=0.584, kw=0.000, di=1.000) | Akhir=0.2732 | Genre=['Crime', 'Mystery', 'Thriller'] | Sutradara=['Christopher Nolan']
+
+[TF-IDF Per Kolom - Genre & Tema (0.30/0.30/0.25/0.15)]
+  1. The Dark Knight Rises (2012.0) | Sim=0.6458 (ov=0.297, ge=1.000, kw=0.426, di=1.000) | Akhir=0.9760 | Genre=['Action', 'Crime', 'Drama', 'Thriller'] | Sutradara=['Christopher Nolan']
+  2. Batman Begins (2005.0) | Sim=0.5431 (ov=0.152, ge=0.865, kw=0.351, di=1.000) | Akhir=0.7320 | Genre=['Action', 'Crime', 'Drama'] | Sutradara=['Christopher Nolan']
+  3. Following (1998.0) | Sim=0.4158 (ov=0.036, ge=0.850, kw=0.000, di=1.000) | Akhir=0.4096 | Genre=['Crime', 'Drama', 'Thriller'] | Sutradara=['Christopher Nolan']
+  4. M (1931.0) | Sim=0.3215 (ov=0.010, ge=1.000, kw=0.074, di=0.000) | Akhir=0.2393 | Genre=['Drama', 'Action', 'Thriller', 'Crime'] | Sutradara=['Fritz Lang']
+  5. Batman: Assault on Arkham (2014.0) | Sim=0.3361 (ov=0.160, ge=0.741, kw=0.263, di=0.000) | Akhir=0.2288 | Genre=['Thriller', 'Animation', 'Action', 'Crime'] | Sutradara=['Ethan Spaulding', 'Jay Oliva']
