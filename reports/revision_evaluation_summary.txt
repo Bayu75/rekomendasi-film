@@ -1,0 +1,15 @@
+=== HASIL EVALUASI GROUND TRUTH INDEPENDEN (MOVIEMATCH) ===
+
+                            Skenario                      Model  Precision@5  Recall@5  NDCG@5  Coverage@5_%  Diversity@5  Precision@10  Recall@10  NDCG@10  Coverage@10_%  Diversity@10  Latensi_ms
+        Co-Liked Items (Film Serupa)            Random Baseline       0.0133    0.0001  0.0138          3.28       0.9922        0.0170     0.0002   0.0161           6.46        0.9923        0.02
+        Co-Liked Items (Film Serupa)           Popular Baseline       0.4780    0.0046  0.4278          0.01       0.9876        0.5863     0.0116   0.5270           0.02        0.9927        9.04
+        Co-Liked Items (Film Serupa)            TF-IDF Gabungan       0.1160    0.0009  0.1233          3.07       0.8914        0.1000     0.0016   0.1095           5.84        0.9092        7.49
+        Co-Liked Items (Film Serupa)        Per Kolom - Seragam       0.2580    0.0019  0.2708          2.99       0.9264        0.2410     0.0038   0.2546           5.54        0.9427        8.00
+        Co-Liked Items (Film Serupa) Per Kolom - Alur & Keyword       0.2273    0.0017  0.2401          3.04       0.9248        0.1900     0.0028   0.2095           5.78        0.9425        7.64
+        Co-Liked Items (Film Serupa)   Per Kolom - Genre & Tema       0.2113    0.0016  0.2270          3.07       0.9314        0.1803     0.0027   0.1999           5.85        0.9475        9.51
+Leave-One-Out (Rekomendasi Personal)            Random Baseline       0.0000    0.0000  0.0000          7.03       0.9921        0.0000     0.0000   0.0000          13.55        0.9922        0.04
+Leave-One-Out (Rekomendasi Personal)           Popular Baseline       0.0033    0.0167  0.0084          0.02       0.9883        0.0032     0.0319   0.0134           0.03        0.9917        8.08
+Leave-One-Out (Rekomendasi Personal)            TF-IDF Gabungan       0.0046    0.0228  0.0144          2.72       0.9075        0.0029     0.0288   0.0163           4.98        0.9298       39.48
+Leave-One-Out (Rekomendasi Personal)        Per Kolom - Seragam       0.0046    0.0228  0.0145          2.49       0.9459        0.0027     0.0273   0.0159           4.52        0.9660       42.40
+Leave-One-Out (Rekomendasi Personal) Per Kolom - Alur & Keyword       0.0055    0.0273  0.0159          2.67       0.9359        0.0036     0.0364   0.0188           4.90        0.9567       43.14
+Leave-One-Out (Rekomendasi Personal)   Per Kolom - Genre & Tema       0.0052    0.0258  0.0153          2.66       0.9385        0.0035     0.0349   0.0183           4.94        0.9601       40.18
