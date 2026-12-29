@@ -9,9 +9,9 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.preprocessing import normalize
 
 # Ubah menjadi True setelah file vektor dari Widhi diletakkan di data/processed/sbert_embeddings.npy
-USE_SBERT = False
-SBERT_PATH = "data/processed/sbert_embeddings.npy"
-
+USE_SBERT = True
+SBERT_PATH = "data/processed/sbert_embeddings_all_minilm_l6_v2.npy"
+SBERT_IDS_PATH = "data/processed/sbert_movie_ids.csv"
 
 def parse_list_col(val):
     if pd.isna(val) or str(val).strip() == "":
@@ -188,13 +188,24 @@ def main():
     }
 
     if USE_SBERT:
-        if not os.path.exists(SBERT_PATH):
-            raise FileNotFoundError(f"File vektor Widhi tidak ditemukan di {SBERT_PATH}")
-        mat_sbert = normalize(np.load(SBERT_PATH).astype(np.float32), norm="l2")
-        if mat_sbert.shape[0] != n_catalog:
-            raise ValueError(
-                f"Jumlah baris SBERT ({mat_sbert.shape[0]}) tidak cocok dengan katalog ({n_catalog})."
+        if not os.path.exists(SBERT_PATH) or not os.path.exists(SBERT_IDS_PATH):
+            raise FileNotFoundError(
+                f"Pastikan {SBERT_PATH} dan {SBERT_IDS_PATH} sudah ada di data/processed/."
             )
+        raw_sbert = np.load(SBERT_PATH, mmap_mode="r")
+        sbert_ids = pd.read_csv(SBERT_IDS_PATH)["id"].astype(int).to_numpy()
+
+        if len(sbert_ids) != raw_sbert.shape[0]:
+            raise ValueError("Jumlah baris sbert_movie_ids.csv tidak sama dengan file .npy.")
+
+        # Selaraskan urutan baris matriks SBERT agar 100% cocok dengan df["id"]
+        sbert_id_to_row = {int(mid): i for i, mid in enumerate(sbert_ids)}
+        missing_ids = [mid for mid in df["id"] if mid not in sbert_id_to_row]
+        if missing_ids:
+            raise ValueError(f"Ada {len(missing_ids)} ID katalog yang tidak ditemukan di SBERT.")
+
+        aligned_rows = [sbert_id_to_row[int(mid)] for mid in df["id"]]
+        mat_sbert = normalize(np.asarray(raw_sbert[aligned_rows], dtype=np.float32), norm="l2")
         model_matrices["SBERT Baseline"] = mat_sbert
 
     wr_scores = compute_weighted_rating(df)
